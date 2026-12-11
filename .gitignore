@@ -5,3 +5,4 @@ dist-server
 .env.local
 coverage
 *.tsbuildinfo
+.env.example
